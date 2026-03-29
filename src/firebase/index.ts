@@ -3,13 +3,13 @@ import { getFirestore } from "firebase/firestore";
 import { getAuth } from "firebase/auth";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDuvin6Smktd74xp9_bAi9Ih5KbGttsNus",
-  authDomain: "playstation-b79c9.firebaseapp.com",
-  projectId: "playstation-b79c9",
-  storageBucket: "playstation-b79c9.firebasestorage.app",
-  messagingSenderId: "289846867330",
-  appId: "1:289846867330:web:c5a52b991d90efd230cb9b",
-  measurementId: "G-03K1RSFZ5W"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID
 };
 
 const app = initializeApp(firebaseConfig);
