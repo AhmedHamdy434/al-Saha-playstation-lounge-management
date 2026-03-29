@@ -32,7 +32,7 @@
 </template>
 
 <script setup lang="ts">
-import { Gamepad2, LayoutDashboard, Settings, History, LogOut, Sun, Moon } from 'lucide-vue-next';
+import { Gamepad2, LayoutDashboard, Settings, History, LogOut, Sun, Moon, Info } from 'lucide-vue-next';
 import { useAuth } from '../composables/useAuth';
 import { useTheme } from '../composables/useTheme';
 
@@ -66,6 +66,11 @@ const links = [
         name: 'السجل',
         path: '/history',
         icon: History
+    },
+    {
+        name: 'عن الساحة',
+        path: '/about',
+        icon: Info
     }
 ]
 const handleLogout = async () => {
